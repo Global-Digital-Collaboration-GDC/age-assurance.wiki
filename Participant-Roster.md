@@ -2,12 +2,14 @@
 * AdNovum
 * Ayra
 * AAMVA
+* Brazil (Co-Lead)
 * DIDAS
 * Dyne.
 * FIDO
 * France
 * Gates Foundation 
 * GSMA
+* Google (Co-Lead)
 * IAB/IETF
 * IEEE
 * ISOC
