@@ -3,7 +3,7 @@ AdNovum
 Ayra
 AAMVA
 DIDAS
-[Dyne.org](http://dyne.org/) 
+Dyne.
 FIDO
 France
 Gates Foundation 
