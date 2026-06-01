@@ -1,1 +1,1 @@
-Welcome to the Age Verification Task Force wiki!
+Welcome to the Age Assurance Task Force wiki!
