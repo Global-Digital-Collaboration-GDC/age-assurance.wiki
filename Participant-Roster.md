@@ -7,6 +7,7 @@
 * FIDO
 * France
 * Gates Foundation
+* Germany
 * GSMA
 * Google (Co-Lead)
 * IEEE
