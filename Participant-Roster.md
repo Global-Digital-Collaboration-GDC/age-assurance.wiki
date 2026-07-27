@@ -21,7 +21,6 @@
 * OpenID Foundation
 * PolicyLab Africa
 * Samsung
-* SIROS
 * Swisscom
 * TNO
 * UK
