@@ -2,21 +2,25 @@
 * Ayra
 * AAMVA
 * Brazil (Co-Lead)
+* COSS 
 * DIDAS
-* Dyne.
+* Dyne
+* European Commission 
 * FIDO
 * France
 * Gates Foundation
 * Germany
 * GSMA
 * Google (Co-Lead)
+* Hovi 
 * IEEE
 * ISOC
 * Mastercard
 * Mozilla
-* OpenID
+* OpenID Foundation
 * PolicyLab Africa
 * Samsung
+* SIROS
 * Swisscom
 * TNO
 * UK
