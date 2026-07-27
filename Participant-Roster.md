@@ -14,6 +14,7 @@
 * Google (Co-Lead)
 * Hovi 
 * IEEE
+* India
 * ISOC
 * Mastercard
 * Mozilla
